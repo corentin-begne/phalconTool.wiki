@@ -29,3 +29,4 @@
     * [modify](Models-Modify)
     * [export](Models-Export)
     * [import](Models-Import)
+  * [release](Release)
