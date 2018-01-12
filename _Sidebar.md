@@ -1,7 +1,7 @@
 * [Overview](Home)
 * [Rest](Rest)
 * [Websocket](Websocket)
-* [User/Social/Permisisons](User)
+* [User Management](User)
   * [Social](User-Social)
   * [Permissions](User-Permissions)
 * [Libary Engine](Library-Engine)
