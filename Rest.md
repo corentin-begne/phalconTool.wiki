@@ -8,15 +8,22 @@ $loader->registerClasses([
 ```
 
 Example :  
+**TestSampleManager[js]**
 ```
-    testAction(){  // controller action
-        Rest::init(); // check request validity
-        Rest::checkParams(['id]); // check if required params are in the $_POST data
-        try{
-          ...
-          Rest::renderSuccess();
-        } catch(Exception){
-          Rest::renderError($e->getMessage()); 
-        } 
-    }
+TestSampleManager.prototype.send = function(){
+   
+}
+```
+**SampleController [php]** 
+```
+testAction(){
+    Rest::init(); // check request validity
+    Rest::checkParams(['id']); // check if required params are in the $_POST data
+    try{
+      ...
+      Rest::renderSuccess();
+    } catch(Exception){
+      Rest::renderError($e->getMessage()); 
+    } 
+}
 ```
