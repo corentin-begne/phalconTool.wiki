@@ -1,6 +1,6 @@
-A server and user class are provided and include in the cli application.<br>  
-[Phalcon\Websocket\Server](http://corentin-begne.github.io/phalconTool/docs/Phalcon/Websocket/Server.html)<br> 
-[Phalcon\Websocket\Client](http://corentin-begne.github.io/phalconTool/docs/Phalcon/Websocket/User.html)<br>   
+A server and user class are provided and include in the cli application.  
+[Phalcon\Websocket\Server](http://corentin-begne.github.io/phalconTool/docs/Phalcon/Websocket/Server.html)  
+[Phalcon\Websocket\Client](http://corentin-begne.github.io/phalconTool/docs/Phalcon/Websocket/User.html)  
 To manage the server, a template task and class are include in the default application.
 To initialize the communication with the server a library is used client side.
 
