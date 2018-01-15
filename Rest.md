@@ -8,24 +8,24 @@ $loader->registerClasses([
 ], true);
 ```
 
-Example :  
+<b><u>Example :</u></b>  
 
 **View [sample/test.phtml]**
 ```html
-<<<form class='action' preventDefault stopPropagation action-data='<&#63;=json_encode([     
+<form class='action' preventDefault stopPropagation action-data='<?=json_encode([     
         'type' => 'submit',
         'fn' => 'action',
         'class' => 'TestSampleManager',
         'name' => 'save'
-    ])&#63;>'>
-    <<&#63;=\Phalcon\Tag::hiddenField([
+    ])?>'>
+    <?=\Phalcon\Tag::hiddenField([
         'id'
     ])>
-    <<&#63;=\Phalcon\Tag::textField('username'))>
-    <<&#63;=Phalcon\Tag::submitButton([
+    <?=\Phalcon\Tag::textField('username'))>
+    <?=Phalcon\Tag::submitButton([
         'Send'
     ])?>
-<</<form<>
+</<form>
 ```
 **TestSampleManager [js]**
 ```javascript
