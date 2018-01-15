@@ -1,4 +1,5 @@
 To use the Rest functionality you need to include the class in the loader or active the [API Library](../API).
+[See full doc](http://corentin-begne.github.io/phalconTool/docs/Rest.html)
 ```php
 <?
 $loader->registerClasses([
@@ -25,7 +26,7 @@ $loader->registerClasses([
     <?=Phalcon\Tag::submitButton([
         'Send'
     ])?>
-</<form>
+</form>
 ```
 **TestSampleManager [js]**
 ```javascript
@@ -51,7 +52,7 @@ testAction(){
 
 saveAction(){
     Rest::init(); // check request validity
-    Rest::checkParams(['id', 'username']); // check if required params
+    Rest::checkParams(['id', 'username']); // check required params
     try{
       //...
       Rest::renderSuccess();
