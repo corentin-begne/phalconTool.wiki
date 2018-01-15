@@ -1,5 +1,6 @@
 To use the Rest functionality you need to include the class in the loader or active the [API Library](../API).
 [See full doc](http://corentin-begne.github.io/phalconTool/docs/Rest.html)
+
 ```php
 <?
 $loader->registerClasses([
@@ -12,6 +13,7 @@ $loader->registerClasses([
 <b><u>Example :</u></b>  
 
 **View [sample/test.phtml]**
+
 ```html
 <form class='action' preventDefault stopPropagation action-data='<?=json_encode([     
         'type' => 'submit',
@@ -29,6 +31,7 @@ $loader->registerClasses([
 </form>
 ```
 **TestSampleManager [js]**
+
 ```javascript
 TestSampleManager.prototype.save = function(element){
     var that = this;
@@ -44,6 +47,7 @@ TestSampleManager.prototype.save = function(element){
 }
 ```
 **SampleController [php]** 
+
 ```php
 <?
 testAction(){
