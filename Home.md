@@ -15,7 +15,8 @@ The server libraries are manage by [composer](https://getcomposer.org/doc/00-int
 }
 ```
 
-Google library only used for authentification
+[API doc](http://corentin-begne.github.io/phalconTool/docs/)
+[Google library](https://github.com/google/google-api-php-client/tree/1.1.7) only used for authentification
 
 ## Bower
 
@@ -25,11 +26,7 @@ Google library only used for authentification
 }
 ```
 
-This library include some helpers and models, jquery and require.
-[jsHelpers](http://corentin-begne.github.io/jsHelpers/docs/)
-[jsModels](http://corentin-begne.github.io/jsModels/docs/)
-[jquery](https://jquery.com/)
-[require](http://requirejs.org/)
+This library include some [helpers](http://corentin-begne.github.io/jsHelpers/docs/) and [models](http://corentin-begne.github.io/jsModels/docs/), [jquery](https://jquery.com/) and [require](http://requirejs.org/).
 
 ### Features : 
 * [CLI commands](Commands)
