@@ -12,6 +12,8 @@ $loader->registerClasses([
 
 <b><u>Example :</u></b>  
 
+<u><b>See :</b></u>
+[ManagerModel](http://corentin-begne.github.io/jsModels/docs/ManagerModel.html)
 **View [sample/test.phtml]**
 
 ```html
@@ -32,6 +34,9 @@ $loader->registerClasses([
 ```
 **TestSampleManager [js]**
 
+<u><b>See :</b></u>
+[ActionModel](http://corentin-begne.github.io/jsModels/docs/ActionModel.html)
+[ActionHelper](http://corentin-begne.github.io/jsHelpers/docs/ActionHelper.html)
 ```javascript
 TestSampleManager.prototype.save = function(element){
     var that = this;
