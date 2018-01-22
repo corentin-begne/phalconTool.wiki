@@ -14,7 +14,8 @@ $loader->registerClasses([
 
 **View [sample/test.phtml]**
 
-<u><b>See :</b></u>  [ManagerModel](http://corentin-begne.github.io/jsModels/docs/ManagerModel.html)  
+<u><b>See :</b></u>  
+[ManagerModel](http://corentin-begne.github.io/jsModels/docs/ManagerModel.html)  
 
 ```html
 <form class='action' preventDefault stopPropagation action-data='<?=json_encode([     
