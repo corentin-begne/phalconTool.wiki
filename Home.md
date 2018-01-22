@@ -2,6 +2,7 @@ This tool can be used to manage any [Phalcon](https://phalconphp.com/fr/) projec
 It provide a complete Client/Server structure to help to make applications easier and manage data from SCRUD.
 
 # Features : 
+* [Initialization](Initialization)
 * [CLI commands](Commands)
 * [SCRUD](SCRUD)
 * [Rest API](API)
@@ -12,8 +13,8 @@ It provide a complete Client/Server structure to help to make applications easie
 * [Release system](Release)
 
 # Environnement
+## Dependencies managers
 The server libraries are manage by [composer](https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx) and the client by [bower](https://bower.io/).
-
 ### Composer
 
 ```
@@ -38,17 +39,20 @@ The server libraries are manage by [composer](https://getcomposer.org/doc/00-int
 
 This library include some [helpers](http://corentin-begne.github.io/jsHelpers/docs/) and [models](http://corentin-begne.github.io/jsModels/docs/), [jquery](https://jquery.com/) and [require](http://requirejs.org/).
 
-## Php
+## Operating system
+You need to use Linux as operating system, [Ubuntu 16.04 LTS 64bits](https://ubuntu-fr.org/telechargement) would be the best.
+I recommend to use [virtual box](https://www.virtualbox.org/) under a [Windows 7/10 64bits](https://www.microsoft.com/fr-fr/software-download/) to make save image of working space clear and functional.
 
-Support php >=5.4 but I recommend to user php >= 7.0 with [FastCGI](http://php.net/manual/fr/install.fpm.php)
+## Php
+Support php >=5.4 but I recommend to use php >= 7.0 with [FastCGI](http://php.net/manual/fr/install.fpm.php) anyway.
 
 ## Apache
-Project use apache with some .htaccess controling applications folders access so you need to set the document root to the public directory.
+Project use apache with some .htaccess controlling applications folders access so you need to set the document root to the public directory.
 
 ## Editor
 I suggest to use [Sublime Text](https://www.sublimetext.com/) having a lot of usefull plugin including [less2css](https://github.com/timdouglas/sublime-less2css) allowing to compiling less file to css in the same folder on save.
 
 ## Node
-Node and npm are required for the css and javascript build using [less](https://www.npmjs.com/package/less), [uglifyfs](https://www.npmjs.com/package/uglifyjs) and [requirejs](https://www.npmjs.com/package/requirejs)
+Node and npm are required for the css and javascript build using [less](https://www.npmjs.com/package/less), [uglifyjs](https://www.npmjs.com/package/uglifyjs) and [requirejs](https://www.npmjs.com/package/requirejs).
 
-[Complete environement/application setup tutorial](Tutorial)
+More detail following this [complete environement/application setup tutorial](Tutorial)
