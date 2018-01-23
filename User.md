@@ -12,5 +12,5 @@ Also 2 customizable classes :
 [\Manager\User](http://corentin-begne.github.io/phalconTool/docs/Manager/User.html)  
 
 <div align="center">
-	![Schema user](img/schemaUser.png "Schema user")
+	<img src="img/schemaUser.png" />
 </div>
