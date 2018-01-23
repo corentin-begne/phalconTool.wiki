@@ -2,4 +2,6 @@ The social part is managed by the UserSocial and SocialType tables, [google api]
 You can add others social connect type like facebook, twitter ...  
 It can be removed if you dont need social connect.
 
-![Schema UserSocial](img/schemaUserSocial.png "Schema UserSocial")
+<div align="center">
+	![Schema UserSocial](img/schemaUserSocial.png "Schema UserSocial")
+</div>
