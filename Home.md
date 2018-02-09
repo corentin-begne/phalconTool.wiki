@@ -6,7 +6,7 @@ It provide a complete Client/Server structure to help to make applications easie
 * [CLI commands](Commands)
 * [SCRUD](SCRUD)
 * [Rest API](API)
-* [User management](User-Social-and-Permissions)
+* [User management](User)
 * [Websocket](Websocket)
 * [Library engine](Library-Engine)
 * [Translations](Message)
