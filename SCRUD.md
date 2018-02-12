@@ -35,10 +35,10 @@ On this page you can :
 On click on the + button, it wiil open a new tab to create a row.  
 Url model : http://localhost/scrud/[model]+[model2]+[model3]/create  
 
-http://localhost/scrud/PermissionType/search
+http://localhost/scrud/PermissionType/create
 
 <div align="center">
-    <img src="img/modelSearch.png" />
+    <img src="img/modelCreate.png" />
 </div>
 
 # Model Update

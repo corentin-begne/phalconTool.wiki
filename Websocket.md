@@ -1,15 +1,15 @@
 A server and user class are provided and include in the cli application.  
 <u><b>See :</b></u>  
-[Phalcon\Websocket\Server](http://corentin-begne.github.io/phalconTool/docs/Phalcon/Websocket/Server.html)  
-[Phalcon\Websocket\Client](http://corentin-begne.github.io/phalconTool/docs/Phalcon/Websocket/User.html)  
+[Phalcon\Websocket\Server](https://corentin-begne.github.io/phalconTool/docs/Phalcon/Websocket/Server.html)  
+[Phalcon\Websocket\Client](https://corentin-begne.github.io/phalconTool/docs/Phalcon/Websocket/User.html)  
 
 To manage the server, a template task and class are include in the default application.  
 <u><b>See :</b></u>  
-[ServerTask](http://corentin-begne.github.io/phalconTool/docs/ServerTask.html)  
-[Websocket\Server](http://corentin-begne.github.io/phalconTool/docs/Websocket/Server.html)  
+[ServerTask](https://corentin-begne.github.io/phalconTool/docs/ServerTask.html)  
+[Websocket\Server](https://corentin-begne.github.io/phalconTool/docs/Websocket/Server.html)  
 
 To initialize the communication with the server a library is used client side.  
-[Websocket client](http://corentin-begne.github.io/jsHelpers/docs/WebsocketHelper.html)
+[Websocket client](https://corentin-begne.github.io/jsHelpers/docs/WebsocketHelper.html)
 
 <u><b>Example :</b></u>
 
@@ -46,7 +46,7 @@ var TestSampleManager;
         var data = {
             id:(new Date()).getTime()
         };
-        var roomName = "exmaple";
+        var roomName = "example";
         this.socket.connect("ws://"+document.domain+":9000/"+roomName, data, connected);
 
         function connected(){
