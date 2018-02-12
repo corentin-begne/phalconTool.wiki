@@ -1,5 +1,5 @@
-To use the Rest functionality you need to include the class in the loader or active the [API Library](../API).
-<u><b>See :</b></u> [full doc](http://corentin-begne.github.io/phalconTool/docs/Rest.html)
+To use the Rest functionality you need to include the class in the loader or active the [API Library](API).
+<u><b>See :</b></u> [full doc](https://corentin-begne.github.io/phalconTool/docs/Rest.html)
 
 ```php
 <?
@@ -15,7 +15,7 @@ $loader->registerClasses([
 **View [sample/test.phtml]**
 
 <u><b>See :</b></u>  
-[ManagerModel](http://corentin-begne.github.io/jsModels/docs/ManagerModel.html)  
+[ManagerModel](https://corentin-begne.github.io/jsModels/docs/ManagerModel.html)  
 
 ```html
 <form class='action' preventDefault stopPropagation action-data='<?=json_encode([     
@@ -36,8 +36,8 @@ $loader->registerClasses([
 **TestSampleManager [js]**
 
 <u><b>See :</b></u>  
-[ActionModel](http://corentin-begne.github.io/jsModels/docs/ActionModel.html)  
-[ActionHelper](http://corentin-begne.github.io/jsHelpers/docs/ActionHelper.html)
+[ActionModel](https://corentin-begne.github.io/jsModels/docs/ActionModel.html)  
+[ActionHelper](https://corentin-begne.github.io/jsHelpers/docs/ActionHelper.html)
 ```javascript
 TestSampleManager.prototype.save = function(element){
     var that = this;
@@ -56,11 +56,11 @@ TestSampleManager.prototype.save = function(element){
 
 ```php
 <?
-testAction(){
+function testAction(){
     Phalcon\Tag::setDefault('id', time());
 }
 
-saveAction(){
+function saveAction(){
     Rest::init(); // check request validity
     Rest::checkParams(['id', 'username']); // check required params
     try{
