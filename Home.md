@@ -26,7 +26,7 @@ The server libraries are manage by [composer](https://getcomposer.org/doc/00-int
 }
 ```
 
-[API doc](http://corentin-begne.github.io/phalconTool/docs/)  
+[API doc](https://corentin-begne.github.io/phalconTool/docs/)  
 [Google library](https://github.com/google/google-api-php-client/tree/1.1.7) only used for authentification
 
 ### Bower
@@ -37,7 +37,7 @@ The server libraries are manage by [composer](https://getcomposer.org/doc/00-int
 }
 ```
 
-This library include some [helpers](http://corentin-begne.github.io/jsHelpers/docs/) and [models](http://corentin-begne.github.io/jsModels/docs/), [jquery](https://jquery.com/) and [require](http://requirejs.org/).
+This library include some [helpers](https://corentin-begne.github.io/jsHelpers/docs/) and [models](https://corentin-begne.github.io/jsModels/docs/), [jquery](https://jquery.com/) and [require](http://requirejs.org/).
 
 ## Operating system
 You need to use Linux as operating system, [Ubuntu 16.04 LTS 64bits](https://ubuntu-fr.org/telechargement) would be the best.
