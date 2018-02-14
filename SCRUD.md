@@ -14,7 +14,7 @@ http://localhost/scrud/
 
 # Search
 On click on a table link, it will open a new tab to search on it.  
-Url model : http://localhost/scrud/[model]+[model2]+[model3]/search  
+Url model : http://localhost/scrud/[model]+[modeln]/search  
 
 http://localhost/scrud/PermissionType/search  
 
@@ -33,7 +33,7 @@ On this page you can :
 
 # Create
 On click on the + button, it wiil open a new tab to create a row.  
-Url model : http://localhost/scrud/[model]+[model2]+[model3]/create  
+Url model : http://localhost/scrud/[model]+[modeln]/create  
 
 http://localhost/scrud/PermissionType/create
 
@@ -43,7 +43,7 @@ http://localhost/scrud/PermissionType/create
 
 # Update
 On click on the row, it will open a new tab to edit it.  
-Url model : http://localhost/scrud/[model]+[model2]+[model3]/read?id=[idModel]  
+Url model : http://localhost/scrud/[model]+[modeln]/read?id=[idModel]  
 
 http://localhost/scrud/PermissionType/read?id=1  
 
