@@ -58,6 +58,7 @@ var RobotHelper;
     RobotHelper = function(cb){
         var that = this;
         extendSingleton(RobotHelper);
+        this.name = "Robot";        
 
         require([
             "bower_components/cb-models/action"
@@ -83,24 +84,68 @@ var RobotHelper;
         }
     };
 
-    RobotHelper.prototype.create = function() {
-        var that = this;
+    // event binded on a form
+    RobotHelper.prototype.create = function(element) {
+        this.action.apiForm(this.name+"/create", new FormData($(element)[0]), check);
 
+        function check(result){
+            if(result.success){
+                console.log("Robot created successfully");
+            } else {
+                console.error("Error on Robot creation", result.error);
+            }
+        }
     }; 
 
+    // event binded on a form
     RobotHelper.prototype.update = function() {
-        var that = this;
+        this.action.apiForm(this.name+"/update", new FormData($(element)[0]), check);
 
+        function check(result){
+            if(result.success){
+                console.log("Robot updated successfully");
+            } else {
+                console.error("Error on Robot update", result.error);
+            }
+        }
     };          
 
+    // ids must be primary key values
     RobotHelper.prototype.delete = function() {
-        var that = this;
+        this.action.api(this.name+"/delete", {
+            ids:[2]
+        }, check);
 
+        function check(result){
+            if(result.success){
+                console.log("Robots deleted successfully");
+            } else {
+                console.error("Error on Robot delete", result.error);
+            }
+        }
     };   
 
+    // 
     RobotHelper.prototype.find = function() {
-        var that = this;
-        
+        this.action.api(this.name+"/find", {
+            conditions:[{
+                type:">",
+                name:"ro_id",
+                value:2
+            }],
+            fields:"ro_name", // list of the selected columns separated by a comma, default *
+            order:"ro_name asc", // all mysql order possibilities
+            offset:0, // offset to use with limit to get the good range
+            limit:10
+        }, check);
+
+        function check(result){
+            if(result.success){
+                console.log("Robots successfully found", result.data);
+            } else {
+                console.error("Error on Robot find", result.error);
+            }
+        }
     };
 })();
 ```
